@@ -6,7 +6,18 @@
 
 3. Os caixas da loja poderão lançar as compras realizadas pelos clientes dentro do Sistema.  
 
-4. Software cadastra os funcionários(incluindo todas as informações relevantes) e controla a presença dos mesmos.       
+4. Software cadastra os funcionários(incluindo todas as informações relevantes) e controla a presença dos mesmos. 
+
+
+# Requisitos Iniciais (Lucas):
+
+1. 
+
+2.
+
+3. 
+
+4.      
 
 
 # Requisitos consolidados e priorizados (Coletivo):
