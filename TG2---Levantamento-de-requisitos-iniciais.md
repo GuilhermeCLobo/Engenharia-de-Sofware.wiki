@@ -11,13 +11,13 @@
 
 # Requisitos Iniciais (Lucas):
 
-1. 
+1. Por medidas de segurança, os usuários deveram colocar login e senha sempre que excluir ou modificar um produto do estoque.
 
-2.
+2. Ao entrar no sistema, os usuários deveram colocar seu login e senha. 
 
-3. 
+3. Gerente terá uma conta exclusiva com acesso ao que os outros funcionários estão fazendo quando utilizam o sistema.
 
-4.      
+4. Os produtos lançados serão lançados em categorias e o gerente poderá ter acesso a um gráfico com limite de dias, meses ou anos sobre as vendas por categorias de produto.
 
 
 # Requisitos consolidados e priorizados (Coletivo):
