@@ -1,4 +1,4 @@
-# Requisitos Iniciais (Individual):
+# Requisitos Iniciais (Guilherme):
 
 1. É possível incluir, excluir e modificar produtos na lista de Estoque do estabelecimento.
 
