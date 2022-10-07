@@ -5,3 +5,10 @@
 
 # Comentários
 
++ ManipularProduto():void ----> Permite a adição/remoção de itens.
++ ManipularPromoçoes():void --> Adicionar/remover promoções.
++ VigiarAtividades():void ----> Acesso a todas as atividades realizadas pelos funcionários.
++ DataScience():void ---------> Acesso a todos os dados de compra.
++ VisualizarProd(): void -----> Visualização dos produtos.
++ EfetuarCompra():void -------> Efetua compra.
++ Amazenamento(): void -------> Armazena dados de compra.
